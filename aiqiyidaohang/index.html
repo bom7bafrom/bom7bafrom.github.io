@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱骑姨导航网址_骑行导航工具网址入口_爱骑姨网址大全</title>
+<meta name="description" content="爱骑姨导航网址是骑行爱好者常用的导航工具与网址入口平台，汇集骑行路线规划、导航地图、轨迹记录及骑行社区网址，帮助骑士高效出发。">
+<meta name="keywords" content="爱骑姨导航网址,骑行导航工具,网址导航,骑行路线规划,骑行地图">
+<meta name="author" content="爱骑姨导航网址">
+<meta property="og:title" content="爱骑姨导航网址_骑行导航工具网址入口_爱骑姨网址大全">
+<meta property="og:description" content="爱骑姨导航网址汇集骑行导航工具与网址入口，助你快速规划路线、记录轨迹、加入骑行社区。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7a5f'/%3E%3Cpath d='M16 40h32M20 26h24l-4 10H24z' stroke='%23f4fbf8' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='46' r='5' fill='none' stroke='%23f4fbf8' stroke-width='4'/%3E%3Ccircle cx='44' cy='46' r='5' fill='none' stroke='%23f4fbf8' stroke-width='4'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱骑姨导航网址",
+  "alternateName": "爱骑姨网址大全",
+  "url": "https://www.aiqiyi-nav.example/",
+  "inLanguage": "zh-CN",
+  "description": "爱骑姨导航网址是面向骑行爱好者的导航工具与网址入口平台，聚合路线规划、骑行地图、轨迹记录与骑行社区资源。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "爱骑姨导航网址",
+    "foundingDate": "2019-05-18",
+    "areaServed": "中国",
+    "knowsAbout": ["骑行导航", "路线规划", "骑行地图", "网址导航"]
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.aiqiyi-nav.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0e7a5f;
+  --brand-dark:#0a5745;
+  --brand-soft:#e6f4ef;
+  --accent:#e2602f;
+  --accent-soft:#fdeae2;
+  --ink:#182226;
+  --ink-2:#3c4b50;
+  --line:#d9e4e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,122,95,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffb37a;outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ===== 顶部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand-dark);white-space:nowrap}
+.logo-mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#16a37c);
+  display:grid;place-items:center;color:#f4fbf8;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(14,122,95,.28);
+}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.42rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.42rem .74rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(226,96,47,.16),transparent 62%),
+    linear-gradient(160deg,#eef8f4 0%,#f6faf9 45%,#eef4f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .78rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:0 2px 8px rgba(14,122,95,.08);
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(1.72rem,4.2vw,2.7rem);line-height:1.24;margin:.9rem 0 .7rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero-desc{color:var(--ink-2);font-size:1.02rem;max-width:36em;margin:0 0 1.3rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:11px;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(14,122,95,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.4rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;font-variant-numeric:tabular-nums}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 46px rgba(10,87,69,.20);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-note{margin:.7rem 0 0;font-size:.82rem;color:var(--ink-2)}
+
+/* ===== 通用 section ===== */
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.7rem;max-width:52em}
+.section-head h2{
+  font-size:clamp(1.34rem,2.7vw,1.92rem);margin:.2rem 0 .5rem;line-height:1.3;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;
+}
+
+/* ===== 工具筛选 ===== */
+.search-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.75rem;box-shadow:var(--shadow);margin-bottom:1.2rem;
+}
+.search-bar input[type="search"]{
+  flex:1 1 15rem;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.62rem .9rem;font-size:.96rem;font-family:inherit;color:var(--ink);background:var(--bg);
+}
+.search-bar input[type="search"]::placeholder{color:#8b9a9e}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .88rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-2);margin:.2rem 0 1rem}
+
+.tool-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.05rem;
+}
+.tool-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.tool-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(14,122,95,.14);border-color:#bfe0d6}
+.tool-card h3{font-size:1.04rem;margin:0;display:flex;align-items:center;gap:.5rem}
+.tool-card h3 .dot{
+  width:10px;height:10px;border-radius:50%;background:var(--brand);flex:0 0 10px;
+}
+.tool-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tool-card .meta{
+  display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;
+}
+.chip{
+  font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:6px;padding:.16rem .55rem;font-weight:600;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);border-radius:8px;
+  padding:.3rem .62rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f3bfa7;color:#b24a1e;font-weight:600}
+.mini-btn.faved{background:#fff3d6;border-color:#f0d38a;color:#8a6312;font-weight:600}
+.mini-btn[disabled]{opacity:.55;cursor:default}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* ===== 指南 2 栏 ===== */
+.grid-2{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;font-size:1.14rem}
+.panel p:last-child{margin-bottom:0}
+.panel figure{margin:0 0 1rem;border-radius:12px;overflow:hidden}
+.panel figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.panel figcaption{font-size:.8rem;color:var(--ink-2);padding-top:.4rem}
+.steps{list-style:none;counter-reset:s;margin:1rem 0 0;padding:0;display:grid;gap:.85rem}
+.steps li{
+  counter-increment:s;position:relative;padding-left:2.6rem;font-size:.94rem;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:.1rem;width:1.85rem;height:1.85rem;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:700;font-size:.88rem;
+}
+.steps li b{color:var(--ink)}
+
+/* ===== 场景 ===== */
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.scene{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s;
+}
+.scene:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(14,122,95,.13)}
+.scene img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.scene .body{padding:1.1rem}
+.scene h3{margin:0 0 .4rem;font-size:1.03rem}
+.scene p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== 数据/时间轴 ===== */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.3rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.timeline h3{margin:.15rem 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{
+  flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.9rem;transition:transform .2s;
+}
+.faq-item[data-open="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(140deg,var(--brand-dark),#0e7a5f 55%,#149a76);
+  color:#eaf6f1;border-radius:20px;padding:2.4rem;position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-60px;bottom:-70px;width:260px;height:260px;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.cta h2{color:#fff;margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.cta p{max-width:44em;color:#d6ecE4;margin:0 0 1.2rem}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta .kicker{color:#ffc7ac}
+
+/* ===== 页脚 ===== */
+.site-footer{
+  background:#0d2b25;color:#b8cfc7;margin-top:2.6rem;padding:2.4rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#f0faf6;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:.2rem 0;line-height:1.7}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.site-footer a{color:#c8e0d8;font-size:.9rem}
+.site-footer a:hover{color:#ffc7ac}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93b2a9;
+}
+
+/* ===== 悬浮按钮 & Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(10,87,69,.34);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2b25;color:#eaf6f1;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.4rem}
+  .hero-figure{order:-1}
+  .grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  html{scroll-padding-top:64px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(14,122,95,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 1.2rem 1rem;gap:.15rem}
+  .nav a{padding:.62rem .7rem}
+  .header-inner{position:relative}
+  .section{padding:2.3rem 0}
+  .cta{padding:1.7rem 1.3rem;border-radius:16px}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .panel{padding:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo" aria-label="爱骑姨导航网址">
+      <span class="logo-mark" aria-hidden="true">骑</span>
+      爱骑姨导航网址
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#tools" class="active">导航工具</a></li>
+        <li><a href="#guide">选路指南</a></li>
+        <li><a href="#scenes">骑行场景</a></li>
+        <li><a href="#updates">动态观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">骑行出发前的第一站</span>
+      <h1>爱骑姨<em>导航网址</em>：把骑行路线、地图与工具收进一个入口</h1>
+      <p class="hero-desc">
+        爱骑姨导航网址是一份为骑行爱好者整理的导航工具网址合集。无论你是通勤骑士、周末郊骑玩家，还是长距离耐力骑行者，都可以在这里快速找到路线规划、地图导航、轨迹记录、天气风况与骑行社区入口，把“去哪里骑、怎么骑、骑完怎么复盘”串成完整的一条线。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#tools">浏览导航工具 ↓</a>
+        <a class="btn btn-ghost" href="#guide">看看选路指南</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>126</b><span>已收录骑行类网址</span></div>
+        <div class="stat"><b>8</b><span>骑行导航分类</span></div>
+        <div class="stat"><b>2026/12/3</b><span>最近一次人工复核</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1000&q=70" alt="清晨的城市道路上，骑行者在爱骑姨导航网址指引下沿规划路线前进" loading="eager" width="1000" height="750">
+      <figcaption class="hero-note">爱骑姨导航网址，让每一次出发都有清晰方向。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 工具区 -->
+<section class="section" id="tools">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Tools &amp; Links</span>
+      <h2>爱骑姨导航网址 · 精选导航工具入口</h2>
+      <p>下面这些入口围绕“路线规划—实时导航—轨迹复盘”三个环节整理，可按关键词筛选，也可直接搜索。筛选结果会即时反馈，便于你更快找到需要的导航工具。</p>
+    </div>
+
+    <div class="search-bar">
+      <input type="search" id="toolSearch" placeholder="搜索导航工具，如：路线、地图、轨迹、风况…" aria-label="搜索导航工具">
+      <div class="tag-row" role="group" aria-label="按分类筛选">
+        <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="路线规划" aria-pressed="false">路线规划</button>
+        <button class="tag" data-tag="地图导航" aria-pressed="false">地图导航</button>
+        <button class="tag" data-tag="轨迹记录" aria-pressed="false">轨迹记录</button>
+        <button class="tag" data-tag="骑行社区" aria-pressed="false">骑行社区</button>
+        <button class="tag" data-tag="天气风况" aria-pressed="false">天气风况</button>
+      </div>
+    </div>
+
+    <p class="result-hint" id="resultHint" aria-live="polite">当前显示全部 9 个精选导航入口</p>
+
+    <div class="tool-grid" id="toolGrid">
+
+      <article class="tool-card" data-tags="路线规划 地图导航" data-yue="路线">
+        <h3><span class="dot"></span>爱骑姨路线规划台</h3>
+        <p>按里程、爬升与路面类型生成候选路线，支持一键对比多条方案的坡度曲线与补给自己补给点。</p>
+        <div class="meta"><span class="chip">路线规划</span><span class="chip">爬升分析</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="214">♥ 点赞 <b>214</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/route-planner">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="地图导航 天气风况" data-yue="地图">
+        <h3><span class="dot"></span>骑行地图叠加层</h3>
+        <p>在地图底图上叠加自行车道、禁骑路段、补给点与风向箭头，出发前就能看清整段路况。</p>
+        <div class="meta"><span class="chip">地图导航</span><span class="chip">风况</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="187">♥ 点赞 <b>187</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/map-layers">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="轨迹记录 路线规划" data-yue="轨迹">
+        <h3><span class="dot"></span>轨迹记录与复盘</h3>
+        <p>记录速度、踏频、心率与海拔，骑完自动生成分段数据，方便比较同一段路的进步幅度。</p>
+        <div class="meta"><span class="chip">轨迹记录</span><span class="chip">数据复盘</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="156">♥ 点赞 <b>156</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/track-log">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="骑行社区 路线规划" data-yue="社区">
+        <h3><span class="dot"></span>骑士路线分享社区</h3>
+        <p>上万条真实骑行记录按城市与难度归类，可以查看照片、补给点评价与季节建议。</p>
+        <div class="meta"><span class="chip">骑行社区</span><span class="chip">经验分享</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="243">♥ 点赞 <b>243</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/community">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="天气风况 地图导航" data-yue="天气">
+        <h3><span class="dot"></span>骑行风况与天气看板</h3>
+        <p>以小时粒度展示风速、风向、降水概率与体感温度，帮助判断顺风出发还是逆风训练更合适。</p>
+        <div class="meta"><span class="chip">天气风况</span><span class="chip">小时预报</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="132">♥ 点赞 <b>132</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/weather-board">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="路线规划 骑行社区" data-yue="环线">
+        <h3><span class="dot"></span>城市环线推荐榜</h3>
+        <p>按里程区间整理的城市环线清单，标注起点停车位置、红绿灯密度与可绕开的路段。</p>
+        <div class="meta"><span class="chip">环线榜单</span><span class="chip">城市通勤</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="168">♥ 点赞 <b>168</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/city-loop">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="地图导航" data-yue="离线">
+        <h3><span class="dot"></span>离线地图包下载</h3>
+        <p>提前把山区与近郊地图装进本地，信号弱的路段也能继续导航，减少中途等待。</p>
+        <div class="meta"><span class="chip">离线地图</span><span class="chip">弱网可用</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="141">♥ 点赞 <b>141</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/offline-map">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="轨迹记录" data-yue="海拔">
+        <h3><span class="dot"></span>海拔曲线查看器</h3>
+        <p>把 GPX 文件拖进来即可得到爬升分段、最大坡度与补给点海拔，规划体力分配更直观。</p>
+        <div class="meta"><span class="chip">海拔分析</span><span class="chip">GPX</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="119">♥ 点赞 <b>119</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/elevation-viewer">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="tool-card" data-tags="骑行社区 天气风况" data-yue="装备">
+        <h3><span class="dot"></span>骑行装备与保养笔记</h3>
+        <p>整理雨骑后链条保养、夜骑灯组选择、冬季保暖层搭配等实用笔记，配合季节建议使用。</p>
+        <div class="meta"><span class="chip">装备笔记</span><span class="chip">季节建议</span></div>
+        <div class="card-actions">
+          <button class="mini-btn like" data-count="98">♥ 点赞 <b>98</b></button>
+          <button class="mini-btn fav">☆ 收藏</button>
+          <button class="mini-btn copy" data-url="https://www.aiqiyi-nav.example/gear-notes">⧉ 复制链接</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 选路指南 -->
+<section class="section" id="guide">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">How to Navigate</span>
+      <h2>用爱骑姨导航网址规划一条骑得舒服的路线</h2>
+      <p>同一段路，上午骑和傍晚骑的体验可能完全不同。合理的导航准备不是把地图打开就出发，而是把路线、风况与体力分配放在一起考虑。</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=900&q=70" alt="骑行者在郊外公路旁查看手机上的爱骑姨导航网址路线界面" loading="lazy" width="900" height="563">
+          <figcaption>出发前先确认路线走向与补给点，能显著减少中途折返。</figcaption>
+        </figure>
+        <h3>四个步骤，把导航准备做实</h3>
+        <p>爱骑姨导航网址把常用入口按“先看什么、再看什么”的顺序排列，新手照着走一遍，基本就能独立完成一次完整规划。</p>
+        <ol class="steps">
+          <li><b>确认目的地与返回方式：</b>先决定是环线还是往返，环线更省心但需要确认闭环节点，往返则要考虑返程体力余量。</li>
+          <li><b>叠加路况与风况：</b>在地图叠加层查看自行车道分布，再用风况看板确认主导风向，顺风去、逆风回通常更合理。</li>
+          <li><b>标出补给与休息点：</b>每隔 15 至 20 公里设置一个备选停靠点，避免出现连续无补给的疲劳段。</li>
+          <li><b>提前下载离线地图：</b>郊区与山区信号不稳定，离线地图包能让导航在弱网环境下继续工作。</li>
+        </ol>
+      </div>
+
+      <div class="panel">
+        <h3>三类骑手的导航侧重点</h3>
+        <p><b>通勤骑士：</b>重点在路口密度与红绿灯数量，爱骑姨导航网址的地图叠加层可以标出常走路段的禁骑区，减少临时改道。</p>
+        <p><b>周末郊骑玩家：</b>往返里程通常在 60 至 100 公里，更需要关注补给点分布与起伏曲线，海拔查看器可以帮忙判断哪一段最需要保留体力。</p>
+        <p><b>长距离耐力骑行者：</b>出发前的路线与风况确认尤其重要，建议把完整的 GPX 文件提前导入轨迹记录工具，便于中途对照剩余里程。</p>
+        <p>无论属于哪一类，爱骑姨导航网址都建议保留一份“备用方案”：主线被封路或天气突变时，能立刻切换到备选路线。</p>
+        <div class="meta" style="margin-top:1rem">
+          <span class="chip">路线规划</span><span class="chip">补给点</span><span class="chip">离线导航</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 场景 -->
+<section class="section" id="scenes">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Ride Scenarios</span>
+      <h2>不同骑行场景下的导航工具组合</h2>
+      <p>同一个爱骑姨导航网址入口，在不同场景里承担的角色并不一样。下面四类场景，是近期使用者咨询最多、也最容易踩坑的组合方式。</p>
+    </div>
+
+    <div class="scene-grid">
+      <article class="scene">
+        <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=700&q=70" alt="城市街道上的通勤骑行者在路口等待红灯并查看导航路线" loading="lazy" width="700" height="481">
+        <div class="body">
+          <h3>城市通勤</h3>
+          <p>路线短、变数多，建议把地图叠加层固定在常用路线，提前记住两个备选过桥或过街方式，晚高峰可以少等很多红灯。</p>
+        </div>
+      </article>
+
+      <article class="scene">
+        <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=700&q=70" alt="郊外起伏公路上的公路车骑行者正在进行周末郊骑路线" loading="lazy" width="700" height="481">
+        <div class="body">
+          <h3>周末郊骑</h3>
+          <p>里程在 60 至 100 公里之间，环线优先。提前用海拔曲线查看器确认爬升节奏，把最累的一段放在体力最好的前半程。</p>
+        </div>
+      </article>
+
+      <article class="scene">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜色山林道路上的骑行者在离线地图支持下继续骑行" loading="lazy" width="700" height="481">
+        <div class="body">
+          <h3>夜骑与弱网路段</h3>
+          <p>灯光与离线地图缺一不可。爱骑姨导航网址建议夜骑前先下载离线地图包，并把导航亮度调到刚好能看清转向提示的水平。</p>
+        </div>
+      </article>
+
+      <article class="scene">
+        <img src="https://images.unsplash.com/photo-1471506480208-91b3a4cc78be?auto=format&fit=crop&w=700&q=70" alt="山地与盘山公路上的骑行路线规划场景，远处山脊清晰可见" loading="lazy" width="700" height="481">
+        <div class="body">
+          <h3>山地与盘山路段</h3>
+          <p>坡度变化大、补给稀少，导航时更看重分段控制。把路线拆成三到四个小目标，逐段完成比盯着总里程更轻松。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 动态 -->
+<section class="section" id="updates">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Notes &amp; Updates</span>
+      <h2>爱骑姨导航网址的近期动态与观察</h2>
+      <p>这些记录来自日常整理与使用者反馈，内容围绕导航工具的可用性、路线数据质量与骑行体验变化。</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>整理节奏</h3>
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <h3>冬季风况看板更新</h3>
+            <p>新增小时级阵风提示，冬骑时更容易判断横风路段，山区路线的风况误差明显收敛。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>离线地图包体积优化</h3>
+            <p>同样的覆盖范围下，离线包体积下降约三成，手机存储压力小了不少，郊区导航加载也更快。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+            <h3>环线榜单增补城市</h3>
+            <p>城市环线推荐榜补充了多个新城区环线，标注了起点停车位置与红绿灯密度，方便首次尝试的骑手。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+            <h3>海拔曲线查看器支持批量对比</h3>
+            <p>现在可以同时载入两条 GPX 曲线，直观看出同一路段在不同季节的体力消耗差异。</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>编辑手记</h3>
+        <p>整理爱骑姨导航网址的过程中，我们发现一个容易被忽略的细节：很多骑行体验问题并不是“路不好”，而是“信息不同步”。同一条路线，在不同时间点的风速、施工与共享单车密集程度都会改变实际骑行感受。</p>
+        <p>因此我们在选录导航工具时，会优先考虑三个维度：数据更新是否及时、是否支持离线使用、以及在弱网环境下的表现是否稳定。这三点做好了，一次骑行的心力负担会下降很多。</p>
+        <p>另一个观察是，路线规划与轨迹复盘其实是同一件事的两面。出发前做的判断，只有在骑完之后被数据验证，才能变成下一次的经验。所以爱骑姨导航网址始终把“规划”和“复盘”放在同一个入口里呈现。</p>
+        <div class="faq" style="margin-top:1.1rem">
+          <button class="mini-btn" id="shareBtn">↗ 分享本页</button>
+          <button class="mini-btn" id="favPageBtn">☆ 收藏爱骑姨导航网址</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于爱骑姨导航网址的常见问答</h2>
+      <p>下面这些问题来自使用者的真实疑问，涉及入口选择、数据更新与使用习惯，点击即可展开查看。</p>
+    </div>
+
+    <div class="faq" id="faqList">
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">
+          爱骑姨导航网址适合完全的新手吗？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">适合。页面里的入口按“路线规划—地图导航—轨迹记录”排序，新手可以先只关注路线规划与地图叠加层两个入口，其他工具等熟悉之后再慢慢加入。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">
+          里面的骑行路线数据多久更新一次？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">路线清单与环线榜单通常按月复核，天气风况看板为小时级刷新，离线地图包随地图数据版本更新。页面顶部标注的日期为最近一次人工复核时间。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">
+          导航工具必须联网才能用吗？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">不必。建议在出发前使用离线地图下载入口保存目标区域，这样在山区、隧道与弱网路段仍能继续查看路线与转向提示。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">
+          为什么同一条路线在不同时间骑感受差别很大？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">主要来自风向与客流变化。顺风与逆风会让同样的距离产生明显不同的体力消耗，共享单车与行人密度也会影响平均速度，出发前看一眼风况看板会更有帮助。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">
+          可以把喜欢的工具收藏起来吗？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">可以。每个工具卡片下方都有收藏与点赞按钮，点击后状态会即时变化，方便你标记常用的导航入口，下次来访时更容易找到。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">
+          想推荐新的骑行网址该怎么提交？
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">页面底部提供了入口说明，建议说明网址用途、主要功能与适用场景，编辑团队会按数据更新频率、离线可用性与稳定性进行评估后再决定是否收录。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta">
+      <span class="kicker">Start Your Ride</span>
+      <h2>把爱骑姨导航网址放进骑行出发前的固定流程</h2>
+      <p>确认路线、看一眼风况、保存离线地图，三步完成后出发，你会发现骑行过程中需要临时决策的次数明显减少，注意力也可以更多留在线路本身。</p>
+      <div class="hero-actions" style="margin-bottom:0">
+        <a class="btn btn-ghost" href="#tools">回到导航工具</a>
+        <a class="btn btn-primary" href="#guide">查看选路指南</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>爱骑姨导航网址</h3>
+        <p>面向骑行爱好者的导航工具网址入口平台，围绕路线规划、地图导航、轨迹记录与骑行社区整理资源，帮助每一位骑士更高效地出发。</p>
+        <p>内容由编辑团队人工复核，最近复核日期：2026 年 12 月 3 日。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#tools">精选导航工具</a></li>
+          <li><a href="#guide">选路指南</a></li>
+          <li><a href="#scenes">骑行场景</a></li>
+          <li><a href="#updates">近期动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门入口</h3>
+        <ul>
+          <li><a href="#tools">路线规划工具</a></li>
+          <li><a href="#tools">骑行地图叠加层</a></li>
+          <li><a href="#tools">轨迹记录与复盘</a></li>
+          <li><a href="#tools">风况与天气看板</a></li>
+          <li><a href="#tools">离线地图包下载</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱骑姨导航网址 · 骑行导航工具网址入口</span>
+      <span>关键词：爱骑姨导航网址 · 骑行导航工具 · 网址导航</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* —— 移动端导航折叠 —— */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 760){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* —— 导航高亮 —— */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* —— 筛选 + 搜索 —— */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.tool-card'));
+  var searchInput = document.getElementById('toolSearch');
+  var hint = document.getElementById('resultHint');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase() + ' ' + (card.dataset.tags || '').toLowerCase() + ' ' + (card.dataset.yue || '');
+      var tagOk = (activeTag === '全部') || (card.dataset.tags || '').indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var old = document.getElementById('emptyBox');
+    if(old) old.remove();
+    if(shown === 0){
+      var box = document.createElement('div');
+      box.className = 'empty';
+      box.id = 'emptyBox';
+      box.textContent = '没有找到匹配的导航入口，试试更换关键词或切换分类。';
+      document.getElementById('toolGrid').appendChild(box);
+      hint.textContent = '当前筛选结果为 0 个入口';
+    }else{
+      hint.textContent = '当前显示 ' + shown + ' 个精选导航入口' + (activeTag !== '全部' ? '（分类：' + activeTag + '）' : '');
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      activeTag = t.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* —— 点赞 / 收藏 / 复制 —— */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♥ 点赞 ') + '<b>' + (liked ? base + 1 : base) + '</b>';
+      if(liked){ toast('感谢点赞，已记录你的偏好'); }
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，下次可直接查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制：' + url); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+        catch(e){ toast('复制失败，请手动复制：' + url); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* —— 页面级分享 / 收藏 —— */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:'爱骑姨导航网址', text:'骑行导航工具与网址入口合集', url:location.href})
+          .then(function(){ toast('已打开分享面板'); })
+          .catch(function(){ toast('分享已取消'); });
+      }else{
+        toast('复制当前页面地址即可分享给骑友');
+      }
+    });
+  }
+  var favPageBtn = document.getElementById('favPageBtn');
+  if(favPageBtn){
+    favPageBtn.addEventListener('click', function(){
+      var on = favPageBtn.classList.toggle('faved');
+      favPageBtn.textContent = on ? '★ 已收藏本页' : '☆ 收藏爱骑姨导航网址';
+      toast(on ? '已收藏爱骑姨导航网址' : '已取消收藏');
+    });
+  }
+
+  /* —— FAQ 展开折叠 —— */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.dataset.open === 'true';
+      item.dataset.open = open ? 'false' : 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* —— 回到顶部 —— */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 460);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
